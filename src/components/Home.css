@@ -1,0 +1,60 @@
+.home-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+    font-family: 'Arial', sans-serif;
+  }
+  
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+  }
+  
+  h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #222;
+  }
+  
+  .logout-button {
+    padding: 8px 15px;
+    background-color: #ff4d4f;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .logout-button:hover {
+    background-color: #d9363e;
+  }
+  
+  .user-info {
+    text-align: left;
+    margin-bottom: 30px;
+  }
+  
+  .user-info h2 {
+    margin-bottom: 10px;
+    color: #333;
+  }
+  
+  .user-info p {
+    margin: 6px 0;
+    font-size: 16px;
+    color: #555;
+  }
+  
+  .loading {
+    text-align: center;
+    font-size: 18px;
+    color: #777;
+    margin-top: 100px;
+  }
